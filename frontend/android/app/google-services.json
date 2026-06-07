@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "930420038197",
+    "project_id": "vocab-93e7b",
+    "storage_bucket": "vocab-93e7b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930420038197:android:08d79d7d4c14111463af7c",
+        "android_client_info": {
+          "package_name": "com.example.vocab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE0V3Zr9B0TTd9od_PJhV_gUBEXXDvFjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
